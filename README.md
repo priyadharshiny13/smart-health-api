@@ -4,9 +4,10 @@
 
 [![CI/CD](https://github.com/yourusername/smart-health-api/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/yourusername/smart-health-api/actions)
 [![Python](https://img.shields.io/badge/Python-3.11-blue.svg)](https://python.org)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.111-green.svg)](https://fastapi.tiangolo.com)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.111-green.svg)](https://fastapi.tiangolo.com) 
 [![Docker](https://img.shields.io/badge/Docker-ready-blue.svg)](https://docker.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+📝 [Read the full technical writeup](https://dev.to/priyadharshiny13/building-smart-health-api)
 
 ---
 
